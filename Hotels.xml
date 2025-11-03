@@ -124,4 +124,18 @@
   </Address>
 </Hotel>
 
+<Hotel Rating="4.6">
+  <Name>The Nomad Phoenix</Name>
+  <Phone>480-801-9666</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>2347</Number>
+    <Street>N 28th St</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85018</Zip>
+  </Address>
+</Hotel>
+
+
+
 </Hotels>
