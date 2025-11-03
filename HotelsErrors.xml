@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- error 1: Root element is Hotel -->
+<Hotel>
+
+  <!-- error 2: missing NearestAirport attribute  -->
+  <Hotel Rating="4.1">
+    <Name>Moxy Phoenix Downtown</Name>
+    <Phone>623-291-1200</Phone>
+    <Address>
+      <Number>116</Number>
+      <Street>S Central Ave</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85003</Zip>
+    </Address>
+  </Hotel>
+
+    <!--error 3: no phone  -->
+  <Hotel>
+    <Name>DoubleTree Suites by Hilton Phoenix</Name>
+    <Address NearestAirport="Sky Harbor">
+      <Number>320</Number>
+      <Street>N 44th St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85008</Zip>
+    </Address>
+  </Hotel>
+  
+  <!-- errpr 4: address missing closing tag-->
+  <Hotel Rating="3.0">
+    <Name>Premier Inns Tolleson</Name>
+    <Phone>623-533-4660</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>8399</Number>
+      <Street>W Lynwood St</Street>
+      <City>Tolleson</City>
+      <State>AZ</State>
+      <Zip>85353</Zip>
+  </Hotel>
+
+  <!--error 5: two name elements -->
+  <Hotel Rating="4.2">
+    <Name>Westin</Name>
+    <Name>Duplicate Name</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+</Hotel>

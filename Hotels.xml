@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotels>
+  <Hotel Rating="4.2">
+    <Name>Westin</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+    <Hotel Rating="3.8">
+    <Name>Country Inn &amp; Suites by Radisson, Phoenix Airport, AZ</Name>
+    <Phone>480-306-4343</Phone>
+    <Address NearestAirport="Sky Harbor">
+        <Number>4702</Number>
+        <Street>E University Dr</Street>
+        <City>Phoenix</City>
+        <State>AZ</State>
+        <Zip>85034</Zip>
+    </Address>
+    </Hotel>
+
+    <Hotel Rating="4.6">
+    <Name>The Phoenician, a Luxury Collection Resort, Scottsdale</Name>
+    <Phone>480-941-8200</Phone>
+    <Phone>800-888-8234</Phone>
+    <Address NearestAirport="Sky Harbor">
+        <Number>6000</Number>
+        <Street>E Camelback Rd</Street>
+        <City>Scottsdale</City>
+        <State>AZ</State>
+        <Zip>85251</Zip>
+    </Address>
+    </Hotel>
+
+    <Hotel Rating="3.0">
+    <Name>Premier Inns Tolleson</Name>
+    <Phone>623-533-4660</Phone>
+    <Address NearestAirport="Sky Harbor">
+        <Number>8399</Number>
+        <Street>W Lynwood St</Street>
+        <City>Tolleson</City>
+        <State>AZ</State>
+        <Zip>85353</Zip>
+    </Address>
+    </Hotel>
+
+<Hotel>
+  <Name>DoubleTree Suites by Hilton Phoenix</Name>
+  <Phone>602-225-0500</Phone>
+  <Phone>800-222-8733</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>320</Number>
+    <Street>N 44th St</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85008</Zip>
+  </Address>
+</Hotel>
+
+<Hotel Rating="4.1">
+  <Name>Moxy Phoenix Downtown</Name>
+  <Phone>623-291-1200</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>116</Number>
+    <Street>S Central Ave</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85003</Zip>
+  </Address>
+</Hotel>
+
+<Hotel>
+  <Name>The Westin Phoenix Downtown</Name>
+  <Phone>602-429-3500</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>333</Number>
+    <Street>N Central Ave</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85004</Zip>
+  </Address>
+</Hotel>
+
+<Hotel Rating="4.4">
+  <Name>Sheraton Phoenix Downtown</Name>
+  <Phone>602-262-2500</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>340</Number>
+    <Street>N 3rd St</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85004</Zip>
+  </Address>
+</Hotel>
+
+<Hotel Rating="4.3">
+  <Name>Rise Uptown Hotel</Name>
+  <Phone>480-536-8900</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>400</Number>
+    <Street>W Camelback Rd</Street>
+    <City>Phoenix</City>
+    <State>AZ</State>
+    <Zip>85013</Zip>
+  </Address>
+</Hotel>
+
+<Hotel Rating="4.0">
+  <Name>La Quinta Inn &amp; Suites by Wyndham Phoenix Mesa West</Name>
+  <Phone>480-844-8747</Phone>
+  <Phone>800-753-3757</Phone>
+  <Address NearestAirport="Sky Harbor">
+    <Number>902</Number>
+    <Street>W Grove Ave</Street>
+    <City>Mesa</City>
+    <State>AZ</State>
+    <Zip>85210</Zip>
+  </Address>
+</Hotel>
+
+</Hotels>
